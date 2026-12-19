@@ -32,6 +32,7 @@ jobs:
         env:
           BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
           CHAT_ID: ${{ secrets.CHAT_ID }}
+          BOT_ARCHIVE_KEY: ${{ secrets.BOT_ARCHIVE_KEY }}
         run: python daily_morning.py
 
       - name: Commit state
